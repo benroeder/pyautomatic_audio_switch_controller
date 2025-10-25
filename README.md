@@ -2,6 +2,8 @@
 
 Python controller for the Automatic Audio Switch device - a hardware S/PDIF audio switcher with priority-based automatic input selection.
 
+**Device:** [Available on Tindie](https://www.tindie.com/products/beni_skate/automatic-spdif-opticalrca-audio-switch/)
+
 ## Setup
 
 ```bash
@@ -197,7 +199,9 @@ switch.disconnect()
 - **Baud rate**: 9600
 - **Command format**: `$CMD\r\n`
 
-See `docs/PROTOCOL.md` for complete protocol reference and `docs/Automatic_Audio_Switch.pdf` for device documentation.
+See `docs/PROTOCOL.md` for complete protocol reference.
+
+**Device Documentation:** [Official PDF](https://d3s5r33r268y59.cloudfront.net/datasheets/10187/2024-05-22-07-24-01/Automatic_Audio_Switch.pdf) (cached version: `docs/Automatic_Audio_Switch.pdf`)
 
 ## Input Numbering
 
