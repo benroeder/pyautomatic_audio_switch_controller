@@ -34,16 +34,14 @@ class AudioSwitch:
         """Find device by VID/PID."""
         ports = serial.tools.list_ports.comports()
         for port in ports:
-            if port.vid == 0x3eb and port.pid == 0x204b:
+            if port.vid == 0x3EB and port.pid == 0x204B:
                 return port.device
         raise RuntimeError(f"Device not found (VID:PID {self.VID_PID})")
 
     def connect(self):
         """Open serial connection to device."""
         self.serial = serial.Serial(
-            self.port,
-            baudrate=self.baudrate,
-            timeout=self.timeout
+            self.port, baudrate=self.baudrate, timeout=self.timeout
         )
         time.sleep(0.1)  # Give device time to initialize
 
@@ -90,7 +88,7 @@ class AudioSwitch:
 
         while time.time() - start < timeout:
             if self.serial.in_waiting:
-                line = self.serial.readline().decode('utf-8', errors='ignore').strip()
+                line = self.serial.readline().decode("utf-8", errors="ignore").strip()
                 if line:
                     messages.append(line)
             time.sleep(0.1)
